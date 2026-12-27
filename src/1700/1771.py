@@ -35,5 +35,3 @@ class Solution:
         cache[i][j] = max(self.rec(i+1,j, word, cache), self.rec(i, j-1, word, cache))
         return cache[i][j]
         
-
-        
