@@ -28,3 +28,4 @@ class Solution:
                     heapq.heappush(heap, (d[succ][discount-1], discount-1, succ))
         
         return min(d[n-1]) if min(d[n-1]) < float('inf') else -1
+    
